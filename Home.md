@@ -1,7 +1,8 @@
 Welcome to the metachannels wiki!
 
 # To Do List
-
+* Optimizing API requests
+* Implement Caching of API requests
 
 
 # Already done
