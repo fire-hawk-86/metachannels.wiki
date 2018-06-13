@@ -1,6 +1,7 @@
 Welcome to the metachannels wiki!
 
 # To Do List
+* Make Database seedable for easier development
 * Optimizing API requests
 * Implement Caching of API requests
 
