@@ -1,6 +1,7 @@
 Welcome to the metachannels wiki!
 
 # To Do List
+* seeing related videos only works with the costy "search" method, this means clicking on a video and just watching a video results in a quota over 100 instead of around 3. Adding channels to a metachannel with a result preview as you type also costs 100 contingents **every single time** you type a couple of letters. A solution to these things would be for example, to make related videos optional and at request, by clicking a button on the sidebar or something, but this also would need limitations by ip, so it can not be overused and the complete application is not working anymore. The other solution is to use a non API solution, which I heard the API provider sometimes has a problem with.
 * using API search method very sparingly as just one request uses 100 quota, instead of around 3 quota for other normal requests
 * Optimizing API requests
 * Implement Caching of API requests
