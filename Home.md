@@ -1,6 +1,7 @@
 Welcome to the metachannels wiki!
 
 # To Do List
+* Reorganize tables to better distinguish app data like metachannels, and data from external sources, like videos and channels. Maybe one table for all external resources: channels, videos, from different providers. ([](https://laracasts.com/discuss/channels/eloquent/multiple-models-to-same-table))
 * Error handling of API requests with the real returning error message from the API.
 * Implement Caching of API requests
 
